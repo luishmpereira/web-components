@@ -1,0 +1,39 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+input {
+    padding: 5px;
+    font-size: 35px;
+    border: none;
+}
+
+.carousel {
+    margin: 0 auto;
+    width: 800px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+ul {
+    display: flex;
+    overflow: hidden;
+    position: relative;
+    height: 500px;
+}
+
+ul li {
+    display: inline-flex;
+    border: 1px solid #000;
+    flex: 1;
+    overflow: hidden;
+}
+
+ul li img {
+    object-fit: cover;
+    flex: 1;
+}
