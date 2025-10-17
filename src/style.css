@@ -14,26 +14,65 @@ input {
 
 .carousel {
     margin: 0 auto;
-    width: 800px;
+    width: 100%;
     overflow-x: hidden;
     position: relative;
 }
 
-ul {
+.carousel__track {
     display: flex;
     overflow: hidden;
     position: relative;
     height: 500px;
+    transition: transform ease-in-out 900ms;
 }
 
-ul li {
+.carousel__slide {
     display: inline-flex;
-    border: 1px solid #000;
     flex: 1;
     overflow: hidden;
 }
 
-ul li img {
+.carousel img {
     object-fit: cover;
     flex: 1;
+}
+
+.carousel__control {
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    z-index: 9999;
+    top: 0;
+}
+
+.carousel__control--left {
+    left: 0;
+}
+
+.carousel__control--right {
+    right: 0;
+}
+
+.carousel__paginator {
+    display: flex;
+    position: absolute;
+    width: 100%;
+    justify-content: center;
+    bottom: 15px;
+    z-index: 999999;
+    gap: 15px;
+}
+
+.carousel__paginator li {
+    font-size: 20px;
+    cursor: pointer;
+    list-style-type: none;
+    color: #fff5;
+    transition: all ease-in-out 500ms;
+}
+
+.carousel__paginator li.selected {
+    color: #fff;
+    transform: translateY(-4px);
 }
